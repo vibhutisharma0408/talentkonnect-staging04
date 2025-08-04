@@ -1,8 +1,8 @@
 'use client';
 export default function LeaderboardTable() {
   const data = [
-    { id: 1, name: 'Alice', score: 120 },
-    { id: 2, name: 'Bob', score: 95 },
+    { id: 1, name : 'Alice', score : 120 },
+    { id: 2, name : 'Bob', score : 95 },
   ];
 
   return (
